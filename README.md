@@ -38,10 +38,6 @@ The customized model demonstrated improved swimming posture detection in the eva
 
 Python · SAM2 · YOLOv11 · Computer Vision · Image Segmentation · Pose Estimation · Deep Learning
 
-## Research Report
-
-[View Full Research Report (PDF)](./Swim_Pose_Estimation_Report.pdf)
-
 ## Limitations and Future Work
 
 - Limited dataset size
